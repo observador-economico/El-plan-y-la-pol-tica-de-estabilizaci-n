@@ -1,1 +1,4 @@
-# El-plan-y-la-pol-tica-de-estabilizaci-n
+# El-plan-y-la-política-de-estabilización
+Quedan por señalar las contradicciones aparecidas entre los objetivos del plan de desarrollo (IV Plan y luego V Plan) y la política de estabilización. Hoy parece evidente que con el fin de conseguir el equilibrio monetario interno y reforzar de esta manera la competitividad francesa en el exterior, el “Plan” de Estabilización ha terminado bloqueando el crecimiento creando en los sectores en retroceso, como el textil, o en ciertas regiones sub equipadas como el Oeste de Francia, un paro cada vez más importante y más persistente. 
+It remains to highlight the contradictions between the development plans (IV and V Plans) and stabilization policies, where efforts to achieve monetary balance and competitiveness ultimately constrained growth and increased unemployment in declining sectors and under-equipped regions.
+
